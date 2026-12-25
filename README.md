@@ -1,3 +1,3 @@
-# IDRISIAJS Website v3
+# IDRISIAJS website
 
-Open `config.js`, paste your restricted YouTube Data API key, then replace the Garden and DOORS playlist placeholders with the playlist IDs from their public playlist URLs. Upload all files to the GitHub Pages repository. Latest long videos, Shorts, Fisch, Garden and DOORS sections then update automatically from YouTube.
+Plain HTML, CSS and JavaScript, no build step. New long videos and Shorts appear by themselves through the YouTube settings in `config.js`. `assets/clips/<video id>.mp4` is the short preview that moves on a Shorts card.
