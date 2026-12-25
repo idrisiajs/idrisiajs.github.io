@@ -107,16 +107,16 @@ footer .mark{font-size:2.5rem;justify-self:start}
 .hero-guy{filter:none}
 h1{font-size:33vw}
 .lead{margin:1.1em 0 .9em}
-.acts .btn{width:100%}
 .when{margin-top:24px}
 .hero-guy{position:relative;display:block;height:auto;width:min(100%,520px);margin:8px 0 0 auto}
 .latest-grid{grid-template-columns:minmax(0,1fr)}
 .player{margin:0 calc(var(--pad)*-1);border-radius:0}
 .big-play{width:72px;height:72px;left:18px;bottom:20px;font-size:1.8rem}
 .latest-side .btn{width:100%}
-.short{flex-basis:62vw}
+.short{flex-basis:min(62vw,260px)}
 .arrows{display:none}
 .game-grid{grid-template-columns:1fr}
 .game{height:260px}
 }
+@media(max-width:600px){.acts .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
