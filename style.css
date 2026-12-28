@@ -76,6 +76,8 @@ small{font-size:.9375rem;opacity:.8}
 
 .games{--bg:#fff;color:#000}
 .game-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:18px;margin-top:36px}
+.game-grid.own{grid-template-columns:1fr}
+.own+.game-grid{margin-top:18px}
 .game{display:flex;flex-direction:column;height:clamp(300px,34vw,440px);border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;background:#000}
 .game img{flex:1;min-height:0;width:100%;object-fit:cover;object-position:50% 65%}
 .game span{padding:18px 20px;background:#000}
